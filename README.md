@@ -1,6 +1,6 @@
 # Елена Крылова
 
-## Вайб-кодер и визуальный креатор
+## Вайб-кодер и создатель видеоконтента
 
 [![Site](https://img.shields.io/badge/site-GitHub_Pages-brightgreen?style=flat-square)](https://ei2405ei-art.github.io/tak-mozhno/)
 ![vibe-coding](https://img.shields.io/badge/built%20with-vibe--coding-7C3AED?style=flat-square)
