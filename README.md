@@ -14,7 +14,6 @@
 
 <img align="right" width="400" src="https://raw.githubusercontent.com/ei2405ei-art/tak-mozhno/main/screenshots/03-gallery.png" alt="Контент, который наполняет продукты">
 
-## Как читать этот профиль
 
 ## Как читать этот профиль
 
